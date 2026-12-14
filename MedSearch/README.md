@@ -1,4 +1,4 @@
-![MedSearch](banner.png)
+ ![MedSearch](banner.png)
 # 🏥 MedSearch
 
 MedSearch is a Python web scraper built with Selenium. It opens the doctors page of [chaika.am](https://chaika.am/hy/doctors), collects every doctor's name and specialty, prints them, and saves them as JSON and CSV for further analysis.
